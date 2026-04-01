@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@layer components {
+  .kb-page {
+    @apply min-h-dvh bg-gray-100;
+    font-family: "DM Sans", "Segoe UI", sans-serif;
+  }
+
+  .kb-toolbar {
+    @apply border-b border-gray-200 bg-white;
+    padding-top: max(10px, env(safe-area-inset-top, 0px));
+  }
+
+  .kb-board-scroll {
+    display: flex;
+    gap: 14px;
+    padding: clamp(12px, 2vw, 16px);
+    padding-bottom: max(16px, env(safe-area-inset-bottom, 0px));
+    overflow-x: auto;
+    overflow-y: auto;
+    align-items: flex-start;
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+    scrollbar-gutter: stable;
+  }
+}
